@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#a6f0cd;--soft:#adb3bc;--panel:#121214;--edge:#2c2c30}
+body{margin:0;background:#000;color:#f6f7f8;font:1rem/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:35rem;padding:calc(24px + env(safe-area-inset-top)) 20px 28px;margin:auto}
+header,.row,.tabs{display:flex;align-items:center;gap:12px}header{margin:0 0 32px;letter-spacing:-.04em;font-size:1.4rem}
+.brand{display:grid;place-items:center;background:var(--mint);border-radius:13px;width:40px;height:40px;color:#102018}
+.brand svg{width:26px;height:26px}
+#chip{margin-left:auto;font-size:.875rem;letter-spacing:0;color:var(--mint);background:#193328;padding:6px 11px;border-radius:22px}
+h1{font-size:clamp(1.7rem,7vw,2rem);line-height:1.15;font-weight:630;letter-spacing:-.035em;margin:16px 0 8px}
+p{color:var(--soft);margin:0 0 20px;overflow-wrap:anywhere}b{color:#fff}
+.guide,.send,#operation,.file{background:var(--panel);border:1px solid #282c31;border-radius:24px;padding:20px;margin-bottom:18px}
+.guide svg{display:block;width:55%;margin:12px auto 32px}.guide p{color:#f7f7f7;margin-bottom:6px}
+.eyebrow{color:var(--mint);font-weight:600;font-size:.875rem;letter-spacing:.05em}.dim{color:var(--soft);font-size:.875rem;margin-left:auto}
+button,a.download{color:#0b1a15;font:inherit;font-weight:600;background:var(--mint);border:0;min-height:48px;display:flex;justify-content:center;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;width:100%;cursor:pointer;text-decoration:none}
+button svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+button:active{transform:scale(.98)}button:disabled{opacity:.48}
+.secondary{background:#30343a;color:white}
+#refuse{margin-top:10px}.code{padding:22px;text-align:center;color:var(--mint);letter-spacing:5px;font-size:2.4rem;font-variant-numeric:tabular-nums}
+.tabs{margin:20px 0 12px;gap:8px}.tab,.refresh,.link{background:none;color:var(--soft);width:auto;font-size:1rem}
+.tab[aria-pressed=true]{color:white;background:#262a30}
+.refresh{margin-left:auto;color:#f2f5f7}
+.file{padding:15px 16px;border-radius:18px;margin-bottom:10px;overflow-wrap:anywhere}
+.file b{display:block;line-height:1.3}.file p,footer p{font-size:.9rem;margin:5px 0 12px}.file button,.file a.download{font-size:.95rem;min-height:44px}
+#notice{font-size:1rem;color:var(--mint);overflow-wrap:anywhere}#notice.error{color:#ffb8ae}
+footer{border-top:1px solid var(--edge);padding-top:16px;margin-top:32px;text-align:center}
+.link{margin:auto;font-size:.9rem;text-decoration:underline;font-weight:400}
+progress{width:100%;margin:14px 0;accent-color:var(--mint)}
+#working,#selected{overflow-wrap:anywhere}.empty{padding:18px 10px;text-align:center;color:var(--soft)}
+[hidden]{display:none!important}@media(max-width:365px){main{padding-inline:13px}.send{padding:15px}.eyebrow{letter-spacing:0}.dim{font-size:.875rem}.row{gap:8px}}
+#selected{max-height:30vh;overflow:auto}
+.picked{display:flex;align-items:center;gap:8px;padding:5px 0;border-top:1px solid var(--edge);font-size:.925rem}
+.picked span{flex:1;min-width:0;overflow-wrap:anywhere}
+.picked button{width:44px;min-height:44px;background:transparent;color:var(--soft);font-size:1.25rem}
+#total{font-size:.88rem;margin:10px 0 14px}
+#notice button{margin-top:10px}
+.file button+button{margin-top:8px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+#pairing{padding:18px;border-radius:24px;background:var(--panel);border:1px solid var(--edge)}
+#digits{font-size:clamp(2rem,9vw,3.1rem);font-weight:600;letter-spacing:.12em;padding:12px 0 4px}
+#deadline{text-align:center;font-variant-numeric:tabular-nums;font-size:.92rem}
+#connection{padding:12px 16px;border-radius:14px;background:#281f15;color:#ffd3a1}
+#choose{margin-top:16px}
+#selection{margin-top:16px}
+.file .warning{color:#ffb8ae}
+.file .actions{display:flex;gap:10px}
+.file .actions button+button{margin:0}
+.file .actions .secondary{width:auto;min-width:6rem}

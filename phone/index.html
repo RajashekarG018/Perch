@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Perch · Transfer</title><meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<main>
+<header><div class="brand"><svg viewBox="0 0 32 32" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"><path d="M5 10h21l-6-6M27 22H6l6 6"/></svg></div><strong>Perch</strong><span id="chip">Transfer</span></header>
+<section id="landing">
+<h1 id="heading">Your devices</h1>
+<p id="hint" role="status">Checking this browser…</p>
+<div id="pairing" hidden>
+<div class="code" id="digits"></div>
+<p id="deadline"></p>
+<button id="agree">Codes match</button>
+<button id="refuse" class="secondary">Cancel pairing</button>
+</div>
+<div id="intro" hidden>
+<div class="guide">
+<svg viewBox="0 0 160 86" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="16" width="95" height="57" rx="7"/><path d="M4 76h105m-70-1h34"/><rect x="114" y="15" width="36" height="62" rx="7"/><path d="M129 71h6"/><g stroke="#99e9c8"><path d="M33 32h15v15H33zM53 32h8m5 0h8v8m-21 0h8m-1 7h14m-41 7h7m8 0h7m6 1h13m-41 6h15m8 0h11M123 41h17l-5-5m5 14h-17l5 5"/></g></svg>
+<p>On your laptop, open Perch and select <b>Transfer</b>. Choose <b>Create invitation</b> and scan the QR code with your camera.</p>
+</div>
+<p>No account needed. Compare the six digits on both devices. Use this same browser for pickup.</p>
+</div>
+</section>
+<section id="desk" hidden>
+<p id="connection" role="status" hidden></p>
+<div class="send">
+<div class="row"><span class="eyebrow">TO MY LAPTOP</span><span class="dim">250 MiB per file</span></div>
+<h1>Send files</h1>
+<p>Choose one or more files. Pick them up within 24 hours.</p>
+<input id="pick" type="file" hidden multiple>
+<button id="choose"><svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 14v4q0 3 3 3h10q3 0 3-3v-4"/></svg>Choose files</button>
+<div id="selection" hidden><div id="selected"></div><p id="total"></p><div class="row"><button class="secondary" id="clear">Clear</button><button id="ship">Send files</button></div></div>
+</div>
+<div id="operation" hidden><b id="working"></b><progress id="progress" max="100" value="0"></progress><button class="secondary" id="cancel">Cancel</button></div>
+<div id="notice" role="status"></div>
+<div class="row tabs"><button id="incoming" class="tab" aria-pressed="true">Inbox</button><button class="tab" id="outgoing" aria-pressed="false">Sent</button>
+<button id="refresh" class="refresh" aria-label="Refresh files"><svg viewBox="0 0 24 24"><path d="M21 11a9 9 0 1 0-2 7m2-14v7h-7"/></svg></button></div>
+<div id="list"></div>
+</section>
+<footer><p>Private inbox · Files expire after 24 hours</p>
+<button class="link" id="forget" hidden>Forget this browser</button><button class="link" id="retry" hidden>Try again</button></footer>
+</main>
+<script type="module" src="/app.mjs"></script>
+</body></html>
